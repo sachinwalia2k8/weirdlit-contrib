@@ -1,14 +1,35 @@
 # WeirdLit Database
 
-A crowdsourced database of books from small and arcane presses, focusing on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature. This database preserves information about rare and out-of-print books from presses like Centipede Press, Ash-Tree Press, and others.
+A crowdsourced database of books from small and arcane presses, focusing on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature. This database captures information about out-of-print presses and provides detailed bibliographic information about some of the best small specialty presses that are creating high-quality works of art.
 
 > **💡 New to Git/GitHub?** No problem! You can contribute by simply filling out our template and emailing it to us. See the "Path 2: For Non-Technical Contributors" section below. We'll handle all the technical stuff for you.
 
 ## About This Project
 
-WeirdLit is a comprehensive database that documents books from specialized presses that are often difficult to find information about. Many of these presses are no longer active, making it crucial to preserve accurate information about their publications.
+WeirdLit is a comprehensive database that documents books from specialized presses that are often difficult to find information about. We capture information about presses that are no longer active (preserving their legacy) and provide detailed bibliographic information about active specialty presses that continue to create high-quality, limited edition works of art.
 
 This project relies on the knowledge and contributions of collectors, bibliophiles, and enthusiasts who have first-hand experience with these books.
+
+### Why WeirdLit When ISFDB Exists?
+
+You might be wondering: "Why create WeirdLit when the Internet Speculative Fiction Database (ISFDB) already exists?" Great question! While ISFDB is an excellent resource for speculative fiction in general, WeirdLit serves a different and complementary purpose:
+
+**ISFDB focuses on:**
+- Broad coverage of science fiction, fantasy, and horror across all publishers
+- General publication information and bibliographic data
+- Large-scale cataloging of works
+
+**WeirdLit focuses on:**
+- **Specialized small presses** that may not be well-documented elsewhere (Centipede Press, Ash-Tree Press, Arkham House, etc.)
+- **Limited edition books** with detailed physical specifications (binding types, print runs, signatures, paper quality)
+- **Collector-oriented information** about specific editions, variants, and physical characteristics
+- **Visual documentation** with high-quality images of covers, interiors, and special features
+- **Both active and inactive presses**—preserving information about presses that are no longer active, and documenting the exceptional work of active specialty presses creating high-quality limited editions
+- **Community-driven by collectors** who own these books and can provide first-hand, accurate details
+
+**In essence:** ISFDB tells you *what* was published. WeirdLit tells you *exactly what that specific limited edition looks like, feels like, and contains*—information that's crucial for collectors but often missing from general databases.
+
+Both databases serve important but different purposes, and we encourage using both resources!
 
 ## How to Contribute
 
