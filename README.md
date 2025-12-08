@@ -473,6 +473,31 @@ We aim to review submissions within a few days. If there are questions or needed
 
 Contributors are recognized in the project. Your contributions help preserve information about these important books for future collectors and researchers.
 
+## Who is Behind WeirdLit?
+
+WeirdLit is maintained by collectors and bibliophiles who are passionate about preserving detailed information about limited edition books from specialized presses. The project combines:
+
+- **Collector Expertise** - Contributors who own these books and can provide first-hand, accurate details
+- **Technical Innovation** - Advanced OCR, ML, and AI technologies to extract and process information from images
+- **Community Collaboration** - A growing community of enthusiasts working together to document these important works
+
+### Project Maintainer: Sachin Walia
+
+**Sachin Walia** brings decades of experience building Data, AI, and ML technologies for Fintech, Media, and DevOps companies. His technical expertise spans:
+
+- **Data Engineering & Architecture** - Designing and implementing large-scale data systems and pipelines
+- **Machine Learning & AI** - Developing and deploying ML models for production environments
+- **Cloud Infrastructure & DevOps** - Building scalable, reliable systems for high-performance applications
+- **Text Processing & Extraction** - Specializing in OCR, NLP, and automated data extraction from unstructured sources
+
+Beyond his technical background, Sachin is an avid book collector with a particular passion for small specialty presses, especially **Centipede Press**. This unique combination of deep technical knowledge and genuine collector enthusiasm drives WeirdLit's mission to preserve and document these important bibliographic works using cutting-edge technology.
+
+**Contact:**
+- **Email:** sachinwalia2k8@gmail.com
+- **GitHub:** [sachinwalia2k8](https://github.com/sachinwalia2k8)
+
+We're always looking for contributors who share our passion for documenting these specialized presses. Whether you can contribute book information, images, technical expertise, or just help spread the word—every contribution helps preserve this important bibliographic information for future generations.
+
 ## Questions?
 
 **For Technical Contributors:**
