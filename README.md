@@ -35,23 +35,68 @@ Both databases serve important but different purposes, and we encourage using bo
 
 We welcome contributions from anyone who has information about books from these presses. **You don't need to be technical to contribute!** Choose the path that works best for you:
 
+### Minimum Skills Required
+
+Before contributing, you should be comfortable with the following at a basic level:
+
+- **Markdown** - Basic understanding of markdown formatting (headings, lists, links). Don't worry - it's simple and we provide templates!
+  - Learn Markdown: [Markdown Guide](https://www.markdownguide.org/) | [GitHub Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+- **Google Drive** - Ability to upload files to Google Drive folders (we'll provide access)
+  - [Google Drive Help](https://support.google.com/drive)
+- **Image Processing** - Basic ability to resize images to meet our specifications (see Scanning Best Practices below)
+  - Image Compression Tool: [JPEGMini](https://www.jpegmini.com/) (free version available)
+- **Scanning** - Ability to scan book pages using either:
+  - A flatbed scanner (recommended - see specifications below), or
+  - A phone scanning app (acceptable but not preferred)
+  - Scanner Recommendation: [Canon LiDE 120](https://www.canon.com/support/product/scanners/canoscan-lide-series/canoscan-lide-120.html) or similar
+- **File Management** - Basic ability to save, name, and organize files on your computer
+
+**Don't worry if you're not an expert!** We provide detailed templates, examples, and instructions. If you can use a computer for basic tasks (email, web browsing, file saving), you have the skills needed to contribute.
+
+### Markdown Editor Suggestions
+
+You can use any text editor to create or edit markdown files. Here are some free options that work well:
+
+**For Mac:**
+- **TextMate** - Free, lightweight, great for Markdown - [Download TextMate](https://macromates.com/)
+- **IntelliJ IDEA Community Edition** - Free, powerful IDE with excellent Markdown support - [Download IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+- **GitHub's Online Editor** - No installation needed, works directly in your browser after forking - [GitHub Docs: Editing Files](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
+
+**For Windows:**
+- **Notepad++** - Free, popular text editor with Markdown syntax highlighting - [Download Notepad++](https://notepad-plus-plus.org/downloads/)
+- **EditPlus** - Free text editor with Markdown support - [Download EditPlus](https://www.editplus.com/)
+- **IntelliJ IDEA Community Edition** - Free, powerful IDE with excellent Markdown support - [Download IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+- **GitHub's Online Editor** - No installation needed, works directly in your browser after forking - [GitHub Docs: Editing Files](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
+
+**Online (Works on both Mac and Windows):**
+- **GitHub's Online Editor** - Once you fork the repository, you can edit files directly on GitHub - [GitHub Docs: Editing Files](https://docs.github.com/en/repositories/working-with-files/managing-files/editing-files)
+- **VS Code Online** - Free online version of Visual Studio Code - [VS Code for the Web](https://vscode.dev/)
+
+**Tip:** If you're new to Git/GitHub, using GitHub's online editor is the easiest way to get started - just fork the repo, click "Edit" on any file, make your changes, and create a pull request!
+
 ---
 
 ## 🚀 Path 1: For Tech-Savvy Contributors
 
 If you're comfortable with Git, GitHub, and Markdown, you can contribute directly:
 
+**Note:** You'll need a GitHub account to contribute this way. If you don't have one, you can [create a free account](https://github.com/join) - it only takes a few minutes.
+
 ### Quick Start
 
-1. **Fork this repository** on GitHub
-2. **Choose your starting point**: 
+1. **Create a GitHub account** (if you don't already have one) - [Sign up here](https://github.com/join)
+2. **Fork this repository** on GitHub
+3. **Choose your starting point**: 
    - Use [`book-template.md`](book-template.md) for a blank template, or
    - Use [`2001-far-side-lake.md`](2001-far-side-lake.md) as a complete example (represents [this live page](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake))
-3. **Fill in the information** about a book you own or know about
-4. **Create a Pull Request** with your contribution
-5. **Include images** if you have them (upload to Google Drive - see Images section below)
+4. **Edit the file** using a markdown editor (see suggestions below) or GitHub's online editor
+5. **Fill in the information** about a book you own or know about
+6. **Create a Pull Request** with your contribution
+7. **Include images** if you have them (upload to Google Drive - see Images section below)
 
 ### Using Git
+
+**Prerequisites:** You'll need a GitHub account. [Create one here](https://github.com/join) if needed.
 
 ```bash
 # Clone the repository
@@ -64,7 +109,7 @@ git checkout -b add-book-title
 # Create your markdown file
 cp book-template.md books/press-name/year-book-title.md
 
-# Edit the file, then commit
+# Edit the file using your preferred markdown editor, then commit
 git add books/press-name/year-book-title.md
 git commit -m "Add: Book Title by Author"
 git push origin add-book-title
@@ -83,7 +128,7 @@ Then create a Pull Request on GitHub.
 1. **Download the template or example**: 
    - Use [`book-template.md`](book-template.md) as a starting point, or
    - Use the complete example file [`2001-far-side-lake.md`](2001-far-side-lake.md) as a reference (this shows all fields filled in and represents [this live page](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake))
-2. **Open a text editor**: Use any text editor (Notepad, TextEdit, Word, Google Docs, etc.)
+2. **Open a text editor**: Use any text editor (see "Markdown Editor Suggestions" above for recommendations, or use Notepad, TextEdit, Word, Google Docs, etc.)
 3. **Fill in the information**: Follow the template/example and fill in what you know about the book
 4. **Save as a text file**: Save it with a name like `2024-book-title.md` or `2024-book-title.txt`
    - **Remember**: Year at beginning is mandatory, ideally no more than 3 words after the year
@@ -301,10 +346,10 @@ For all images, make sure to provide:
 **Please avoid using phone scanning apps** - they often produce inconsistent quality and distorted images.
 
 **Recommended approach:**
-- Use a **cheap flatbed scanner** like the **Canon LiDE 120** (or similar)
+- Use a **cheap flatbed scanner** like the **Canon LiDE 120** (or similar) - [Canon LiDE 120 Product Page](https://www.canon.com/support/product/scanners/canoscan-lide-series/canoscan-lide-120.html)
 - Scan at **250 DPI** resolution
 - Keep image dimensions to **no more than 1000 x 1500 pixels**
-- Compress images using tools like **JPEGMini** before submitting
+- Compress images using tools like **JPEGMini** before submitting - [JPEGMini Download](https://www.jpegmini.com/) (free version available)
 - Save as JPEG format
 
 **Why these specifications?**

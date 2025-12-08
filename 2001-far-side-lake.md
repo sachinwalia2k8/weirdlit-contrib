@@ -208,6 +208,12 @@ As Charlie tries to make sense of the threads of his life, he comes to understan
 
 ---
 
+# Trivia (Optional)
+
+(No trivia provided for this book)
+
+---
+
 # Related Titles (Optional)
 
 - /ashtree/1999-alabaster-hand-2e
