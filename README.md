@@ -1,14 +1,30 @@
 # WeirdLit Database
 
-A crowdsourced database of books from small and arcane presses, focusing on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature. This database captures information about out-of-print presses and provides detailed bibliographic information about some of the best small specialty presses that are creating high-quality works of art.
+A crowdsourced database of books from small and arcane presses, focusing on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature. This database captures information about both active and inactive specialty presses, preserving the legacy of presses that are no longer in business while documenting the exceptional work of active presses that continue to create high-quality, limited edition works of art.
 
 > **💡 New to Git/GitHub?** No problem! You can contribute by simply filling out our template and emailing it to us. See the "Path 2: For Non-Technical Contributors" section below. We'll handle all the technical stuff for you.
 
 ## About This Project
 
-WeirdLit is a comprehensive database that documents books from specialized presses that are often difficult to find information about. We capture information about presses that are no longer active (preserving their legacy) and provide detailed bibliographic information about active specialty presses that continue to create high-quality, limited edition works of art.
+WeirdLit is a comprehensive database that documents books from specialized presses that are often difficult to find information about. We document both active and inactive specialty presses—preserving the legacy of presses that are no longer in business, while also providing detailed bibliographic information about active presses that continue to create high-quality, limited edition works of art.
 
 This project relies on the knowledge and contributions of collectors, bibliophiles, and enthusiasts who have first-hand experience with these books.
+
+### Technology Behind WeirdLit
+
+WeirdLit leverages advanced technology to transform raw book images and data into clean, structured information:
+
+- **Text Extraction & OCR** - We use Optical Character Recognition (OCR) technology to extract text from scanned book pages, including table of contents, bibliographies, and story sources. This allows us to automatically process images that contributors provide, even when the source material is messy or imperfect.
+
+- **Machine Learning & AI** - Advanced ML and AI models help clean and structure extracted text, identify patterns, correct errors, and format data consistently. This ensures that information extracted from various sources maintains high quality and accuracy.
+
+- **Image Processing** - Sophisticated image processing techniques enhance scanned images, improve readability, and prepare them for both display and text extraction.
+
+- **Automated Rendering** - Our rendering pipeline automatically converts structured markdown data into beautiful, consistent HTML pages with proper formatting, navigation, and responsive design.
+
+- **Data Processing & Validation** - Automated systems validate contributor submissions, check for completeness, and ensure data consistency across the database.
+
+**The Result:** By combining human expertise from collectors with cutting-edge technology, WeirdLit can transform messy, hard-to-read images and incomplete information into clean, pristine, structured source data that's both accurate and beautifully presented. Contributors don't need to be perfect typists or have flawless images—our technology handles the heavy lifting of extraction, cleaning, and formatting.
 
 ### Why WeirdLit When ISFDB Exists?
 
@@ -24,12 +40,21 @@ You might be wondering: "Why create WeirdLit when the Internet Speculative Ficti
 - **Limited edition books** with detailed physical specifications (binding types, print runs, signatures, paper quality)
 - **Collector-oriented information** about specific editions, variants, and physical characteristics
 - **Visual documentation** with high-quality images of covers, interiors, and special features
-- **Both active and inactive presses**—preserving information about presses that are no longer active, and documenting the exceptional work of active specialty presses creating high-quality limited editions
+- **Both active and inactive presses**—preserving information about presses that are no longer in business, and documenting the exceptional work of active specialty presses creating high-quality limited editions
 - **Community-driven by collectors** who own these books and can provide first-hand, accurate details
 
 **In essence:** ISFDB tells you *what* was published. WeirdLit tells you *exactly what that specific limited edition looks like, feels like, and contains*—information that's crucial for collectors but often missing from general databases.
 
 Both databases serve important but different purposes, and we encourage using both resources!
+
+## What You Can Contribute
+
+Before diving into the how-to, here's what you can contribute:
+
+- **New book entries**: Add information about books not yet in the database
+- **Corrections**: Fix errors or add missing information to existing entries
+- **Images**: Submit high-quality photos of book covers, interior pages, etc.
+- **Additional details**: Expand descriptions, add trivia, or include first publication information
 
 ## How to Contribute
 
@@ -44,7 +69,8 @@ Before contributing, you should be comfortable with the following at a basic lev
 - **Google Drive** - Ability to upload files to Google Drive folders (we'll provide access)
   - [Google Drive Help](https://support.google.com/drive)
 - **Image Processing** - Basic ability to resize images to meet our specifications (see Scanning Best Practices below)
-  - Image Compression Tool: [JPEGMini](https://www.jpegmini.com/) (free version available)
+  - **Free Image Optimization Tool**: [ImageOptim](https://imageoptim.com/mac) (Mac) - Free and open source
+  - **Paid Image Compression Tool**: [JPEGMini](https://www.jpegmini.com/) - Paid software with free trial
 - **Scanning** - Ability to scan book pages using either:
   - A flatbed scanner (recommended - see specifications below), or
   - A phone scanning app (acceptable but not preferred)
@@ -89,7 +115,7 @@ If you're comfortable with Git, GitHub, and Markdown, you can contribute directl
 3. **Choose your starting point**: 
    - Use [`book-template.md`](book-template.md) for a blank template, or
    - Use [`2001-far-side-lake.md`](2001-far-side-lake.md) as a complete example (represents [this live page](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake))
-4. **Edit the file** using a markdown editor (see suggestions below) or GitHub's online editor
+4. **Edit the file** using a markdown editor (see "Markdown Editor Suggestions" above) or GitHub's online editor
 5. **Fill in the information** about a book you own or know about
 6. **Create a Pull Request** with your contribution
 7. **Include images** if you have them (upload to Google Drive - see Images section below)
@@ -152,13 +178,6 @@ Once we receive your contribution:
 
 ---
 
-## What You Can Contribute
-
-- **New book entries**: Add information about books not yet in the database
-- **Corrections**: Fix errors or add missing information to existing entries
-- **Images**: Submit high-quality photos of book covers, interior pages, etc.
-- **Additional details**: Expand descriptions, add trivia, or include first publication information
-
 ## Book Information Format
 
 All book entries use Markdown format with YAML frontmatter. This makes it easy to read and edit, even for non-technical contributors.
@@ -193,13 +212,45 @@ You have two options for creating a new book entry:
 - Author(s) and editor(s)
 - ISBN, format, page count, dimensions, price
 - Genres
-- Complete table of contents
+- **Complete table of contents** - ⚠️ **Especially important!** If you provide high-quality images of the table of contents pages, we use OCR (Optical Character Recognition) and ML (Machine Learning) to automatically extract this data. You don't need to manually type everything—just upload clear images!
+- **Bibliography or Story Sources** - ⚠️ **Especially important!** Similar to table of contents, images of bibliography/story sources pages can be automatically extracted using OCR and ML, saving you time from manual typing.
 - Edition details (binding, print run, signatures, etc.)
 - Description of the book
 - Trivia and background information
 - Images of the book
 - Related titles
 - External links to reviews or resources
+
+### External Links of Interest
+
+When contributing external links, consider including the following resources (all optional but valuable):
+
+- **Publisher's page** - Links to the publisher's official page for the book (if available)
+  - Example: `https://www.centipedepress.com/book-title.html`
+- **ISFDB page for the book or collection** - Links to the Internet Speculative Fiction Database entry for the specific book or collection
+  - Example: `https://www.isfdb.org/cgi-bin/pl.cgi?279934`
+- **ISFDB page for the author(s), editor(s)** - Links to ISFDB author/editor pages
+  - Example: `https://www.isfdb.org/cgi-bin/ea.cgi?692`
+- **Goodreads page for the book reviews** - Links to Goodreads where readers can find reviews and ratings
+  - Example: `https://www.goodreads.com/book/show/123456`
+- **Third party reviews of the same edition** - Links to reviews, articles, or blog posts specifically about this edition
+  - Example: Reviews from Locus Magazine, Publishers Weekly, or collector blogs
+
+**Format for external links in your markdown file:**
+```markdown
+# External Links (Optional)
+
+- [Publisher's Page](https://publisher.com/book-title)
+  Official publisher page for this edition
+- [ISFDB: Book Title](https://www.isfdb.org/cgi-bin/pl.cgi?123456)
+  ISFDB entry for Book Title
+- [ISFDB: Author Name](https://www.isfdb.org/cgi-bin/ea.cgi?789)
+  ISFDB entry for Author Name
+- [Goodreads: Book Title](https://www.goodreads.com/book/show/123456)
+  Goodreads page with reviews and ratings
+- [Review at Locus Magazine](https://locusmag.com/review)
+  Review of this specific edition
+```
 
 ## Directory Structure
 
@@ -238,6 +289,7 @@ We're actively seeking contributions for books from these presses:
 - **Haunted Library Press**: Specialized in ghost stories and supernatural fiction
 - **Swan River Press**: Irish publisher specializing in weird fiction and supernatural literature
 - **Fedogan and Bremer**: Limited edition publisher of weird fiction and horror
+- **Egaeus Press**: Limited edition publisher of weird fiction and supernatural literature
 
 We also welcome contributions for books from other small and arcane presses that focus on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature.
 
@@ -312,6 +364,34 @@ book-name-without-extn-{running-number}.jpg
 - If `2024-mowt-metcalfe-01.jpg` through `2024-mowt-metcalfe-05.jpg` already exist
 - Your next image should be `2024-mowt-metcalfe-06.jpg`
 
+#### Image Gallery Order Mapping
+
+**⚠️ IMPORTANT: The order of items in your `image_gallery` list determines which file number gets assigned!**
+
+When you list images in your markdown file's `image_gallery` section, the order matters:
+- **First item in the list** = `01.jpg`
+- **Second item** = `02.jpg`
+- **Third item** = `03.jpg`
+- And so on...
+
+**Example:**
+If your `image_gallery` list is:
+```yaml
+image_gallery:
+  - Front Cover
+  - Title Page
+  - Copyright Page
+```
+
+Then your uploaded files should be named:
+- `book-name-01.jpg` (for Front Cover)
+- `book-name-02.jpg` (for Title Page)
+- `book-name-03.jpg` (for Copyright Page)
+
+**Note:** The image title you provide will be used for both the display title and the alt text (for accessibility).
+
+**Make sure the order in your markdown file matches the order you want your images displayed!** If you need to change the display order, reorder the items in the `image_gallery` list and rename your image files accordingly.
+
 #### What Images to Upload
 
 When contributing images, please include the following (when available):
@@ -320,11 +400,11 @@ When contributing images, please include the following (when available):
 - **Front Cover** - The book's front cover/dust jacket
 - **Title Page** - The title page of the book
 - **Copyright Page** - Provides ISBN, publishing information, and copyright details
-- **Table of Contents** - All pages of the table of contents (if multiple pages)
+- **Table of Contents** - ⚠️ **CRITICAL:** All pages of the table of contents (if multiple pages). High-quality images of these pages are especially valuable because we use OCR (Optical Character Recognition) and ML (Machine Learning) to automatically extract the table of contents data. You don't need to manually type everything—just provide clear, well-scanned images and our system will extract the information automatically!
 - **Back Cover** - The back cover or back of dust jacket
 
 **Additional Important Images:**
-- **Bibliography / Story Sources Page** - All pages showing where stories were first published (if applicable)
+- **Bibliography / Story Sources Page** - ⚠️ **CRITICAL:** All pages showing where stories were first published (if applicable). Like table of contents, these pages are perfect candidates for OCR and ML extraction. High-quality images of bibliography/story sources pages allow us to automatically extract publication information, saving you from manually typing long lists of sources. Just scan clearly and upload!
 - **Limitation Page** - If the book has a limitation statement (please whiteout/redact your limitation number in the image for privacy)
 - **Slipcase** - If the book comes with a slipcase, include images of it
 - **Important Illustrations** - Any striking or significant interior illustrations
@@ -349,7 +429,9 @@ For all images, make sure to provide:
 - Use a **cheap flatbed scanner** like the **Canon LiDE 120** (or similar) - [Canon LiDE 120 Product Page](https://www.canon.com/support/product/scanners/canoscan-lide-series/canoscan-lide-120.html)
 - Scan at **250 DPI** resolution
 - Keep image dimensions to **no more than 1000 x 1500 pixels**
-- Compress images using tools like **JPEGMini** before submitting - [JPEGMini Download](https://www.jpegmini.com/) (free version available)
+- Compress images before submitting using:
+  - **Free option**: [ImageOptim](https://imageoptim.com/mac) (Mac) - Free and open source, drag-and-drop interface
+  - **Paid option**: [JPEGMini](https://www.jpegmini.com/) - Paid software with free trial
 - Save as JPEG format
 
 **Why these specifications?**

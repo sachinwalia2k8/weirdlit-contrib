@@ -19,6 +19,7 @@
 #   Haunted Library Press    → "hauntedlib"
 #   Swan River Press         → "swanriver"
 #   Fedogan and Bremer       → "fedogan"
+#   Egaeus Press             → "egaeus"
 
 press: "centipede"  # Press folder name (use exact folder name from books/ directory)
 year: "2024"  # Publication year (4 digits)
@@ -58,6 +59,20 @@ search_abaa: ""
 # IMPORTANT: Images should NOT be uploaded to GitHub. Upload them to Google Drive instead.
 # See README.md for Google Drive access instructions.
 #
+# ⚠️ CRITICAL: The ORDER of items in this list determines which image file gets assigned!
+# - The FIRST item in the list = 01.jpg
+# - The SECOND item = 02.jpg
+# - The THIRD item = 03.jpg
+# - And so on...
+#
+# Example: If your list is:
+#   - Front Cover     → This will be assigned to: book-name-01.jpg
+#   - Title Page      → This will be assigned to: book-name-02.jpg
+#   - Copyright Page  → This will be assigned to: book-name-03.jpg
+#
+# So make sure the order in this list matches the order you want your images displayed!
+# The title you provide will be used for both the display title and alt text.
+#
 # Image File Naming Format:
 # Use the book's filename (without .html extension) as the base name
 # Format: book-name-without-extn-{running-number}.jpg
@@ -77,12 +92,11 @@ search_abaa: ""
 image_gallery: []
 # Example format (uncomment and modify):
 # image_gallery:
-#   - title: "Front Cover"
-#     alt: "Front cover of Book Title showing dust jacket art"
-#   - title: "Title Page"
-#     alt: "Title page of Book Title"
-#   - title: "Table of Contents Page 1"
-#     alt: "Table of contents page 1 of Book Title"
+#   - Front Cover
+#   - Title Page
+#   - Table of Contents Page 1
+#   - Copyright Page
+#   - Back Cover
 
 ---
 
@@ -145,6 +159,10 @@ List the specific details about this edition. Use the following standardized for
 ---
 
 # Table of Contents
+
+⚠️ **IMPORTANT:** If you have high-quality images of the table of contents pages, you don't need to manually type everything! We use OCR (Optical Character Recognition) and ML (Machine Learning) to automatically extract table of contents data from clear images. Just upload well-scanned images of the TOC pages and our system will extract the information for you.
+
+If you prefer to type it manually or want to add it yourself, use the format below:
 
 List the contents of the book. Use the following format:
 
@@ -229,17 +247,26 @@ Example:
 
 # External Links (Optional)
 
-Add links to external resources, reviews, or related content:
+Add links to external resources, reviews, or related content. Consider including:
 
-- [Link Text](https://example.com)
-  Description of what this link points to (optional)
+- **ISFDB page for the book or collection** - Internet Speculative Fiction Database entry
+- **ISFDB page for the author(s), editor(s)** - ISFDB author/editor pages
+- **Goodreads page for the book reviews** - Goodreads page with reviews and ratings
+- **Publisher's page** - Official publisher page for this edition
+- **Third party reviews of the same edition** - Reviews from magazines, blogs, or other sources
 
 Example:
 
-- [Author's Official Website](https://authorwebsite.com)
-  Official website of the author
+- [ISFDB: Book Title](https://www.isfdb.org/cgi-bin/pl.cgi?123456)
+  ISFDB entry for Book Title
+- [ISFDB: Author Name](https://www.isfdb.org/cgi-bin/ea.cgi?789)
+  ISFDB entry for Author Name
+- [Goodreads: Book Title](https://www.goodreads.com/book/show/123456)
+  Goodreads page with reviews and ratings
+- [Publisher's Page](https://publisher.com/book-title)
+  Official publisher page for this edition
 - [Review at Locus Magazine](https://locusmag.com/review)
-  Review of this book
+  Review of this specific edition
 
 ---
 
@@ -276,7 +303,11 @@ Example:
    - Use blockquotes for quotes
    - Use lists for contents and other structured data
 
-6. **First Published Information:** If you know where stories were first published, include it in the Table of Contents section using the format shown above.
+6. **Table of Contents and Bibliography/Story Sources:** 
+   - ⚠️ **CRITICAL:** High-quality images of table of contents and bibliography/story sources pages are especially valuable!
+   - We use OCR (Optical Character Recognition) and ML (Machine Learning) to automatically extract this data from clear images
+   - You don't need to manually type long lists—just provide well-scanned images and our system will extract the information automatically
+   - If you prefer to type it manually or want to add it yourself, that's fine too—use the format shown in the Table of Contents section above
 
 ---
 

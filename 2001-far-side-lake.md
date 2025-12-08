@@ -59,6 +59,20 @@ search_abaa: "https://www.abaa.org/book/search?searchtype=fulltext&search=Ash-Tr
 # IMPORTANT: Images should NOT be uploaded to GitHub. Upload them to Google Drive instead.
 # See README.md for Google Drive access instructions.
 #
+# ⚠️ CRITICAL: The ORDER of items in this list determines which image file gets assigned!
+# - The FIRST item in the list = 01.jpg
+# - The SECOND item = 02.jpg
+# - The THIRD item = 03.jpg
+# - And so on...
+#
+# Example: If your list is:
+#   - Front Cover     → This will be assigned to: 2001-far-side-lake-01.jpg
+#   - Title Page      → This will be assigned to: 2001-far-side-lake-02.jpg
+#   - Copyright Page  → This will be assigned to: 2001-far-side-lake-03.jpg
+#
+# So make sure the order in this list matches the order you want your images displayed!
+# The title you provide will be used for both the display title and alt text.
+#
 # Image File Naming Format:
 # Use the book's filename (without .html extension) as the base name
 # Format: book-name-without-extn-{running-number}.jpg
@@ -75,27 +89,16 @@ search_abaa: "https://www.abaa.org/book/search?searchtype=fulltext&search=Ash-Tr
 # Before uploading, check Google Drive for existing files and increment from the highest number.
 #
 # Leave empty if no images available
-image_gallery: []
-# Example format (uncomment and modify):
-# image_gallery:
-#   - title: "Front Cover"
-#     alt: "Front Cover"
-#   - title: "Title Page"
-#     alt: "Title Page"
-#   - title: "Copyright Page"
-#     alt: "Copyright Page"
-#   - title: "Table of Contents Page 1"
-#     alt: "Table of Contents Page 1"
-#   - title: "Table of Contents Page 2"
-#     alt: "Table of Contents Page 2"
-#   - title: "Story Sources Page 1"
-#     alt: "Story Sources Page 1"
-#   - title: "Story Sources Page 2"
-#     alt: "Story Sources Page 2"
-#   - title: "Limitation Page"
-#     alt: "Limitation Page"
-#   - title: "Back Cover"
-#     alt: "Back Cover"
+image_gallery:
+  - Front Cover
+  - Title Page
+  - Copyright Page
+  - Table of Contents Page 1
+  - Table of Contents Page 2
+  - Story Sources Page 1
+  - Story Sources Page 2
+  - Limitation Page
+  - Back Cover
 
 ---
 

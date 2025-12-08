@@ -19,6 +19,7 @@
 #   Haunted Library Press    → "hauntedlib"
 #   Swan River Press         → "swanriver"
 #   Fedogan and Bremer       → "fedogan"
+#   Egaeus Press             → "egaeus"
 
 press: "zagava"  # Press folder name (use exact folder name from books/ directory)
 year: "2024"  # Publication year (4 digits)
@@ -77,12 +78,11 @@ search_abaa: ""
 image_gallery: []
 # Example format (uncomment and modify):
 # image_gallery:
-#   - title: "Front Cover"
-#     alt: "Front cover of Book Title showing dust jacket art"
-#   - title: "Title Page"
-#     alt: "Title page of Book Title"
-#   - title: "Table of Contents Page 1"
-#     alt: "Table of contents page 1 of Book Title"
+#   - Front Cover
+#   - Title Page
+#   - Table of Contents Page 1
+#   - Copyright Page
+#   - Back Cover
 
 ---
 
