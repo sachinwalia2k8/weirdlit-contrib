@@ -44,10 +44,12 @@ If you're comfortable with Git, GitHub, and Markdown, you can contribute directl
 ### Quick Start
 
 1. **Fork this repository** on GitHub
-2. **Copy the template**: Use `book-template.md` as a starting point
+2. **Choose your starting point**: 
+   - Use [`book-template.md`](book-template.md) for a blank template, or
+   - Use [`2001-far-side-lake.md`](2001-far-side-lake.md) as a complete example (represents [this live page](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake))
 3. **Fill in the information** about a book you own or know about
 4. **Create a Pull Request** with your contribution
-5. **Include images** if you have them (they'll be processed and watermarked)
+5. **Include images** if you have them (upload to Google Drive - see Images section below)
 
 ### Using Git
 
@@ -78,10 +80,13 @@ Then create a Pull Request on GitHub.
 
 ### Simple Steps
 
-1. **Download the template**: Click on `book-template.md` in this repository and copy its contents
+1. **Download the template or example**: 
+   - Use [`book-template.md`](book-template.md) as a starting point, or
+   - Use the complete example file [`2001-far-side-lake.md`](2001-far-side-lake.md) as a reference (this shows all fields filled in and represents [this live page](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake))
 2. **Open a text editor**: Use any text editor (Notepad, TextEdit, Word, Google Docs, etc.)
-3. **Fill in the information**: Follow the template and fill in what you know about the book
+3. **Fill in the information**: Follow the template/example and fill in what you know about the book
 4. **Save as a text file**: Save it with a name like `2024-book-title.md` or `2024-book-title.txt`
+   - **Remember**: Year at beginning is mandatory, ideally no more than 3 words after the year
 5. **Send it to us**: Email your completed file to **sachinwalia2k8@gmail.com**
 
 ### What to Include
@@ -113,12 +118,30 @@ Once we receive your contribution:
 
 All book entries use Markdown format with YAML frontmatter. This makes it easy to read and edit, even for non-technical contributors.
 
+### Getting Started
+
+You have two options for creating a new book entry:
+
+1. **Start with the template**: Use [`book-template.md`](book-template.md) - a blank template with all fields and instructions
+2. **Start with the example**: Use [`2001-far-side-lake.md`](2001-far-side-lake.md) - a complete, real-world example showing all fields filled in
+   - This example represents the live web page: [https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake](https://www.weirdlit.com/press/ashtree/books/2001-far-side-lake)
+   - Copy it and modify it with your book's information
+
 ### Required Information
 
 - Press name (e.g., "centipede", "ashtree")
 - Publication year
 - Book title
 - Filename (URL-friendly format)
+
+**Filename Guidelines:**
+- **Publishing year at the beginning is mandatory** - ensure it is accurate (4 digits, e.g., "2024")
+- Format: `{year}-{title-slug}.html` where title-slug is lowercase with hyphens
+- **Ideally, use no more than 3 words hyphenated after the year** for better readability
+- Examples:
+  - ✅ Good: `2001-far-side-lake.html` (3 words after year)
+  - ✅ Good: `2024-mowt-metcalfe.html` (abbreviation acceptable)
+  - ⚠️ Avoid: `2001-far-side-of-the-lake-and-other-stories.html` (too long)
 
 ### Optional but Valuable Information
 

@@ -5,7 +5,22 @@
 # REQUIRED FIELDS
 # These fields must be filled in for your submission to be accepted
 
-press: "centipede"  # Options: "centipede", "ashtree", "chiroptera", or other press name
+# PRESS NAME MAPPING
+# Use the exact folder name (value) for the press field below:
+#   Centipede Press          → "centipede"
+#   Ash-Tree Press           → "ashtree"
+#   Chiroptera Press         → "chiroptera"
+#   Arkham House             → "arkham"
+#   Mount Abraxxas           → "abraxxas"
+#   Ghost Story Press        → "ghoststory"
+#   Carcosa Press            → "carcosa"
+#   Sarob Press              → "sarob"
+#   Zagava                   → "zagava"
+#   Haunted Library Press    → "hauntedlib"
+#   Swan River Press         → "swanriver"
+#   Fedogan and Bremer       → "fedogan"
+
+press: "centipede"  # Press folder name (use exact folder name from books/ directory)
 year: "2024"  # Publication year (4 digits)
 book_title: "Book Title Here"  # Full title of the book
 filename: "2024-book-title.html"  # URL-friendly filename (year-title.html, lowercase, hyphens)
@@ -39,18 +54,35 @@ search_abaa: ""
 
 # IMAGE GALLERY
 # List images that should be displayed in the gallery
-# Images should be named: {year}-{filename-base}-{number}.jpg
-# Example: 2024-mowt-metcalfe-01.jpg, 2024-mowt-metcalfe-02.jpg
+# 
+# IMPORTANT: Images should NOT be uploaded to GitHub. Upload them to Google Drive instead.
+# See README.md for Google Drive access instructions.
+#
+# Image File Naming Format:
+# Use the book's filename (without .html extension) as the base name
+# Format: book-name-without-extn-{running-number}.jpg
+# - Use lowercase letters and hyphens (no spaces or special characters)
+# - Add a running number starting from 01 (zero-padded)
+# - Always use .jpg extension
+#
+# Examples:
+# - For filename "2024-mowt-metcalfe.html":
+#   - Images: 2024-mowt-metcalfe-01.jpg, 2024-mowt-metcalfe-02.jpg, etc.
+# - For filename "2001-far-side-lake.html":
+#   - Images: 2001-far-side-lake-01.jpg, 2001-far-side-lake-02.jpg, etc.
+#
+# Before uploading, check Google Drive for existing files and increment from the highest number.
+#
 # Leave empty if no images available
 image_gallery: []
 # Example format (uncomment and modify):
 # image_gallery:
 #   - title: "Front Cover"
-#     alt: "Front Cover"
+#     alt: "Front cover of Book Title showing dust jacket art"
 #   - title: "Title Page"
-#     alt: "Title Page"
-#   - title: "Table of Contents"
-#     alt: "Table of Contents"
+#     alt: "Title page of Book Title"
+#   - title: "Table of Contents Page 1"
+#     alt: "Table of contents page 1 of Book Title"
 
 ---
 
@@ -213,12 +245,26 @@ Example:
 
 # Notes for Contributors
 
-1. **Filename Convention:** Use format `{year}-{title-slug}.html` where title-slug is lowercase with hyphens
-   - Example: `2024-mowt-metcalfe.html` for "Masters of the Weird Tale: John Metcalfe"
+1. **Filename Convention:** 
+   - Format: `{year}-{title-slug}.html` where title-slug is lowercase with hyphens
+   - **Publishing year at the beginning is mandatory** - ensure it is accurate (4 digits)
+   - **Ideally, use no more than 3 words hyphenated after the year** for better readability
+   - Examples:
+     - ✅ Good: `2001-far-side-lake.html` (3 words after year)
+     - ✅ Good: `2024-mowt-metcalfe.html` (abbreviation acceptable)
+     - ⚠️ Avoid: `2001-far-side-of-the-lake-and-other-stories.html` (too long)
 
-2. **Image Naming:** If you're including images, name them:
-   - `{year}-{filename-base}-{number}.jpg` (e.g., `2024-mowt-metcalfe-01.jpg`)
+2. **Image Naming and Upload:**
+   - **Do NOT upload images to GitHub** - Upload to Google Drive instead (see README.md for access)
+   - **File naming format:** `book-name-without-extn-{running-number}.jpg`
+   - Use the book's filename (without `.html`) as the base name
+   - Use lowercase, hyphens, zero-padded numbers (01, 02, 03, etc.)
+   - Examples:
+     - For `2024-mowt-metcalfe.html`: `2024-mowt-metcalfe-01.jpg`, `2024-mowt-metcalfe-02.jpg`
+     - For `2001-far-side-lake.html`: `2001-far-side-lake-01.jpg`, `2001-far-side-lake-02.jpg`
+   - Check Google Drive for existing files and increment from the highest number
    - Images should be high quality (we'll process them for web)
+   - Include title and alt text for each image in the image_gallery section
 
 3. **Accuracy:** Please verify all information before submitting. Include sources when possible.
 
@@ -240,6 +286,6 @@ Example:
 2. Rename it to match your book: `{year}-{title-slug}.md`
 3. Fill in all required fields and as many optional fields as possible
 4. Create a pull request on GitHub with your new or updated markdown file
-5. Include images in your PR if you have them (they'll be processed and watermarked)
+5. **Images:** Upload images to Google Drive (not GitHub) - see README.md for access and naming instructions
 
 Thank you for contributing to the WeirdLit database!
