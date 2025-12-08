@@ -20,6 +20,7 @@
 #   Swan River Press         → "swanriver"
 #   Fedogan and Bremer       → "fedogan"
 #   Egaeus Press             → "egaeus"
+#   Tartarus Press           → "tartarus"
 
 press: "arkham"  # Press folder name (use exact folder name from books/ directory)
 year: "2024"  # Publication year (4 digits)

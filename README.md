@@ -290,6 +290,7 @@ We're actively seeking contributions for books from these presses:
 - **Swan River Press**: Irish publisher specializing in weird fiction and supernatural literature
 - **Fedogan and Bremer**: Limited edition publisher of weird fiction and horror
 - **Egaeus Press**: Limited edition publisher of weird fiction and supernatural literature
+- **Tartarus Press**: Limited edition publisher specializing in weird fiction, supernatural literature, and ghost stories
 
 We also welcome contributions for books from other small and arcane presses that focus on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature.
 
