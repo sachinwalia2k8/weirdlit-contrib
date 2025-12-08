@@ -168,6 +168,8 @@ We're actively seeking contributions for books from these presses:
 - **Sarob Press**: Specialized in ghost stories and supernatural fiction
 - **Zagava**: Limited edition books focusing on weird fiction and literary horror
 - **Haunted Library Press**: Specialized in ghost stories and supernatural fiction
+- **Swan River Press**: Irish publisher specializing in weird fiction and supernatural literature
+- **Fedogan and Bremer**: Limited edition publisher of weird fiction and horror
 
 We also welcome contributions for books from other small and arcane presses that focus on weird fiction, horror, fantasy, crime, science fiction, and supernatural literature.
 
@@ -187,9 +189,89 @@ We also welcome contributions for books from other small and arcane presses that
 
 ### Images
 
-- High resolution preferred (we'll process them for web)
-- Include multiple angles if possible (cover, title page, table of contents, etc.)
-- Images will be watermarked to protect your collection
+**Important: Do not upload images directly to GitHub.** GitHub repositories are not designed for large image files. Instead, follow the process below.
+
+#### Image Upload Process
+
+1. **Request access** to our [Google Drive folder](https://drive.google.com/drive/folders/16TDT6FqcwKQr2pN1guJEw2rSe7Zw7HQI?usp=drive_link)
+   - You can request access directly through the Google Drive link, or
+   - Email us at sachinwalia2k8@gmail.com
+   
+   **When requesting access, please provide:**
+   - Your name
+   - Which press you're contributing for (e.g., Centipede Press, Ash-Tree Press, etc.)
+   - Which book(s) you plan to contribute images for
+   - Your social media account (if possible) - this helps us verify contributors beforehand
+   
+2. **Upload images** to the respective press folder in Google Drive (once access is granted)
+3. **Check for existing files** - Make sure there isn't a file with the same name
+4. **If a file exists with the same name**, increment the number from the highest existing number
+
+**Google Drive Folder:** [https://drive.google.com/drive/folders/16TDT6FqcwKQr2pN1guJEw2rSe7Zw7HQI?usp=drive_link](https://drive.google.com/drive/folders/16TDT6FqcwKQr2pN1guJEw2rSe7Zw7HQI?usp=drive_link)
+
+#### Image File Naming Format
+
+Images must follow this naming convention:
+
+```
+book-name-without-extn-{running-number}.jpg
+```
+
+**Format rules:**
+- Use the book's filename (without the `.html` extension) as the base name
+- Use lowercase letters and hyphens (no spaces or special characters)
+- Add a running number starting from `01`
+- Always use `.jpg` extension
+- Numbers should be zero-padded (01, 02, 03, not 1, 2, 3)
+
+**Examples:**
+- For book `2024-mowt-metcalfe.html`:
+  - `2024-mowt-metcalfe-01.jpg` (front cover)
+  - `2024-mowt-metcalfe-02.jpg` (title page)
+  - `2024-mowt-metcalfe-03.jpg` (table of contents)
+  - `2024-mowt-metcalfe-04.jpg` (interior page)
+
+- For book `2001-far-side-lake.html`:
+  - `2001-far-side-lake-01.jpg`
+  - `2001-far-side-lake-02.jpg`
+  - `2001-far-side-lake-03.jpg`
+
+- For book `1995-alabaster-hand.html`:
+  - `1995-alabaster-hand-01.jpg`
+  - `1995-alabaster-hand-02.jpg`
+
+**Before uploading, check the Google Drive folder:**
+- If `2024-mowt-metcalfe-01.jpg` through `2024-mowt-metcalfe-05.jpg` already exist
+- Your next image should be `2024-mowt-metcalfe-06.jpg`
+
+#### What Images to Upload
+
+When contributing images, please include the following (when available):
+
+**Required Images:**
+- **Front Cover** - The book's front cover/dust jacket
+- **Title Page** - The title page of the book
+- **Copyright Page** - Provides ISBN, publishing information, and copyright details
+- **Table of Contents** - All pages of the table of contents (if multiple pages)
+- **Back Cover** - The back cover or back of dust jacket
+
+**Additional Important Images:**
+- **Bibliography / Story Sources Page** - All pages showing where stories were first published (if applicable)
+- **Limitation Page** - If the book has a limitation statement (please whiteout/redact your limitation number in the image for privacy)
+- **Slipcase** - If the book comes with a slipcase, include images of it
+- **Important Illustrations** - Any striking or significant interior illustrations
+- **Archival Covers** - If the book includes reproductions of original/archival covers
+- **Other Notable Features** - Any other important aspects of the book worth documenting (special binding details, endpapers, etc.)
+
+**Image Metadata:**
+For all images, make sure to provide:
+- **Title** - A descriptive title for the image (e.g., "Front Cover", "Table of Contents Page 1", "Limitation Page")
+- **Alt Text** - Alternative text description for accessibility (can be the same as title or more descriptive)
+
+**Example:**
+- Image: `2024-mowt-metcalfe-01.jpg`
+  - Title: "Front Cover"
+  - Alt: "Front cover of Masters of the Weird Tale: John Metcalfe showing dust jacket art by Ben Baldwin"
 
 #### Scanning Best Practices
 
@@ -209,12 +291,7 @@ We also welcome contributions for books from other small and arcane presses that
 - Compression reduces file size without noticeable quality loss
 
 **What to scan:**
-- Front cover
-- Title page
-- Copyright page
-- Table of contents
-- Any interior illustrations or special pages
-- Dust jacket (if applicable)
+Refer to the "What Images to Upload" section above for the complete list. The scanning specifications above apply to all images.
 
 If you don't have access to a scanner, you can still submit photos taken with a camera, but scanned images are preferred for best quality.
 
